@@ -1,11 +1,13 @@
 
 .about{
-    padding: 1rem;
+    padding: 3rem 1rem;
 }
 
 .about__content{
+    display: flex;
+    flex-direction: column;
     justify-content: center;
-    align-content: center;
+    gap: .5rem;
 }
 
 .about__title{
@@ -32,6 +34,11 @@
     .about__figure{
         display: block;
         margin: 0;
+    }
+
+    .about__figure img{
+        width: 100%;
+        height: auto;
     }
 
     .about__title{

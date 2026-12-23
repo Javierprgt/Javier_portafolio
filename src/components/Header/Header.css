@@ -1,63 +1,64 @@
-.header {
-  background: var(--crema);
-  position: sticky;
-  top: 0;
-  z-index: 10;
+
+.header{
+    width: 100%;
+    min-height: 100vh; /* vh -> alto de la pantalla */
+    background-image: linear-gradient(-20deg, #243b37f5 20%, #523c10c0 100%), url('../../assets/showcase.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 15% 0%;
+    color: var(--primary);
+    display: flex;
+    flex-direction: column;
 }
 
-.navbar {
-  display: flex;
-  justify-content: space-between; 
-  align-items: center;
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 18px var(--lado);
+.navbar__container{
+    width: 90%;
+    height: 10%;
+    margin: 0 auto;
+    text-align: center;
 }
 
-.navbar__logo {
-  font-size: 1.6rem;
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  color: var(--oscuro);
+.navbar__logo{
+    margin: 0;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    font-weight: 600;
 }
 
-.navbar__punto {
-  color: var(--rojo);
+.navbar__menu{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    /*
+    display: flex;
+    gap: 15px;
+    */
 }
 
-.navbar__menu {
-  display: flex;
-  gap: 32px;
-  list-style: none;
+.navbar__menu a{
+    color: var(--primary);
+    font-size: 1.2rem;
+    font-weight: 500;
+    display: block;
+    text-align: center;
 }
 
-.navbar__enlace {
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--oscuro);
-  padding: 6px 0;
-  transition: color 0.2s;
+.navbar__menu a:hover{
+    color: var(--secondary);
+    text-decoration: underline;
 }
 
-.navbar__enlace:hover,
-.navbar__enlace--activo {
-  color: var(--rojo);
-}
+@media(width>=768px){
+    .navbar__container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
 
-@media (max-width: 600px) {
-  .navbar {
-    padding-block: 14px;
-  }
-
-  .navbar__logo {
-    font-size: 1.3rem;
-  }
-
-  .navbar__menu {
-    gap: 14px;
-  }
-
-  .navbar__enlace {
-    font-size: 0.8rem;
-  }
+    .navbar__menu{
+        display: flex;
+        gap: 15px;
+        margin: 0;
+        padding: 1%;
+    }
 }

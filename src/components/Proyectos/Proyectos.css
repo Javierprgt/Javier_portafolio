@@ -1,7 +1,76 @@
+.proyectos{
+    padding: 3rem 1rem;
+    background-color: var(--portfolio);
+}
 
-.proyecto{
-    color: aquamarine;
-    font-size: 900;
-    font-weight: 600;
-    background-color: orange;
+.proyectos__title{
+    font-size: 2rem;
+    margin: 0 0 2rem;
+    color: var(--secondary);
+    text-align: center;
+}
+
+/* Móvil: una tarjeta debajo de otra */
+.proyectos__grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.tarjeta{
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta__imagen{
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.tarjeta__cuerpo{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: .5rem;
+    padding: 1rem 1.25rem 1.5rem;
+}
+
+.tarjeta__titulo{
+    margin: 0;
+    font-size: 1.3rem;
+    color: var(--secondary);
+}
+
+.tarjeta__texto{
+    margin: 0 0 1rem;
+    flex: 1;            /* empuja el botón al fondo de la tarjeta */
+}
+
+.tarjeta__boton{
+    font-size: 1rem;
+}
+
+@media(width>=768px){
+    .proyectos{
+        padding: 4rem 2rem;
+    }
+
+    .proyectos__title{
+        text-transform: uppercase;
+        text-decoration: underline;
+        font-size: 3rem;
+        font-weight: 900;
+    }
+
+    .proyectos__grid{
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
